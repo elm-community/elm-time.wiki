@@ -8,14 +8,13 @@ and how to set up your system to build and run them.
 ### For elm-time
 
 * How to use **Elm flags** to retrieve an initial time from Javacript.
-* 
+* The differences working with **utc-only** and **time zones**.
 
 ### For Elm in General
 
 * The **(!)** function, a syntactic shortcut, is used to format the return of the `init` function.
   Defined **[here](http://package.elm-lang.org/packages/elm-lang/core/latest/Platform-Cmd#!)**.
   Discussion **[here](https://groups.google.com/forum/#!msg/elm-discuss/AXJdAKf4Mbg/MSuw9Y4NCwAJ)**.
-* Using the **compare** functionality.  #TODO
 
 ## Installation
 
