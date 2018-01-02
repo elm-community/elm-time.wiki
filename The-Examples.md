@@ -41,6 +41,6 @@ and how to set up your system to build and run them.
     elm-live --output=index.min.js Main.elm --open
     ```
 1. Observe the following browser screen for **with-timezone** example:
-    ![with_timezone](readme_assets/with_timezone.png)
+    ![with_timezone](assets/with_timezone.png)
 1. Observe the following browser screen for **without-timezone** example:
-    ![with_timezone](readme_assets/without_timezone.png)
+    ![with_timezone](assets/without_timezone.png)
