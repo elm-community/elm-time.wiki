@@ -1,6 +1,6 @@
 # elm-time Examples
 
-This **README** covers knowledge conveyed in these two examples
+This page covers knowledge conveyed in these two examples
 and how to set up your system to build and run them.
 
 ## Feature Highlights
