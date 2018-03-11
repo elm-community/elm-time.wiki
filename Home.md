@@ -4,6 +4,6 @@ This contains information on the **elm-community/elm-time** module that is "too 
 
 * **[[The Examples]]** How to set up and run the example programs; also what they are demonstrating.
 * **[[Using the Time Difference Facility]]** How to use `DateTimeCompare`. *TODO*
-* **[[How We Want the ISO8601 Error Messages to Look]]
+* **[[How We Want the ISO8601 Error Messages to Look]]**
 
 
