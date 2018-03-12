@@ -49,19 +49,9 @@ The fraction offset occurs after the **second** digit sequence.
 The **timezone offset** occurs after the **second** digit sequence if the **fraction offset** does not exist; otherwise it occurs after the **fraction offset**.
 
 * If the **timezone offset** is not specified, the the 'Z' character is substituted as an end-of-string separator.
-* Otherwise one of the delimiters '-' or '+' is required to identify that the **timezone offset** exists.
+* Otherwise one of the delimiters '-' or '+' is required to identify that the **timezone offset** is before or after **UTC**.
 
-### Timezone-hour offset
+If the **timezone-offset** exists, then it consists of:
 
-*TODO*
-
-### Timezone-minute offset
-
-*TODO*
-
-The timezone-minute offset rules are subtle:
-
-* Requires that the **timezone hour offset** exists; this is appended after it.
-* But the **timezone-minute offset** is not required.
-* Like the **timezone-hour offset**, this is fixed-width
-* The ':' separator between them is optional.
+1.  As mentioned above, a '-' or '+' to indicate polarity: it is always followed by a fixed-length digits entry for the **hours**.
+1.  Optionally *TODO*
