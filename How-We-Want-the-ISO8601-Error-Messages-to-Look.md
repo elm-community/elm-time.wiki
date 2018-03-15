@@ -96,4 +96,19 @@ The above template uses pointer characters to identify precisely the part of the
 
 For example, for the above error, here's an example of how to fix it:
 
-> "The fraction consists of 1 to 6 digits, but is rounded to the 3 most-significant digits."
+> "The fraction must consist of 1 to 6 digits, but internally will be rounded to the 3 (or fewer if fewer than 3 are provided) most-significant digits."
+
+### Provide name of the `DateTime` component where the error is happening.
+
+There are **three* components:
+
+1.  The **Date**
+1.  The **Time** (includes the **fraction**)
+1.  The **Timezone Offset**
+
+Example:
+
+> "The 'day-of-month', 29, is too large for its associated 'year' (2007) and 'month' (February) within the **date** component."
+
+*Feedback wanted: is this useful?  Or can the **component** be assumed from the template?*
+
