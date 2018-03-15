@@ -33,25 +33,59 @@ Hence, they are defined to be fixed width.
 
 These components are optional and require preamble delimiters to alert the parser that they exist:
 
-* Fraction offset
+* Fraction
 * Timezone offset
 
-### Fraction Offset
+### Fraction
 
-The fraction offset occurs after the **second** digit sequence.
+The **fraction** occurs after the **second** digit sequence.
 
-* The '.' character identifies that the fraction offset exists
+* The '.' character identifies that the **fraction** exists
 * A digit sequence follows that must have at least 1 digit.
 * There may be more than 3 digits; however fraction is rounded down to 3 digits (milliseconds)
 
 ### Timezone offset
 
-The **timezone offset** occurs after the **second** digit sequence if the **fraction offset** does not exist; otherwise it occurs after the **fraction offset**.
+The **timezone offset** occurs after the **second** digit sequence if the **fraction** does not exist; otherwise it occurs after the **fraction**.
 
 * If the **timezone offset** is not specified, the the 'Z' character is substituted as an end-of-string separator.
 * Otherwise one of the delimiters '-' or '+' is required to identify that the **timezone offset** is before or after **UTC**.
 
 If the **timezone-offset** exists, then it consists of:
 
-1.  As mentioned above, a '-' or '+' to indicate polarity: it is always followed by a fixed-length digits entry for the **hours**.
-1.  Optionally *TODO*
+1.  As mentioned above, a '-' or '+' to indicate polarity: it is always followed by a zero-padded 2-digit entry for the **hours**.
+1.  Optionally a **minutes** section can be appended.  This consists of the delimiter ':' followed by another zero-padded 2-digit entry.
+
+# Error Message Analysis:
+
+Here we assemble the error message needs given the parsing above.
+
+## Error Message Categories
+
+Given the above parsing assumptions, the categories of parsing errors are:
+
+1.  Required delimiter is missing.
+1.  Delimiter character isn't the correct one for the delimiter's position in the string.
+1.  Digit-sequence has wrong length.
+1.  Digit-sequence is out of range.
+1.  Date day-of-month is too large for the associated year and month.
+
+## What Information Should Be Contained in the Error Message?
+
+In accordance with the "Elm Way", error messages should bend-over-backwards to be helpful.  Hence:
+
+*  Identify the digit sequence or delimiter by name.
+
+> "The 'day-of-month', 29, is too large for its associated 'year' (2007) and 'month' (February)."
+
+*  Why the parser can't accept the digit-sequence or delimiter.
+
+> "The digits for the timezone offset for 'hours' is missing.
+
+*  A template that precisely yet succinctly defines where the error is occurring.  Hence, given the error message: `the fraction delimiter, '.', is present but is not followed by its associated digit-sequence for the fraction value itself.`
+
+```
+          1992-05-29T12:25:12.-01:00
+                             ^^
+```
+   The above template uses pointer characters to identify precisely the part of the ISO8601 string where the problem is located. 
