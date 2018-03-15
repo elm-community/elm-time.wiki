@@ -100,7 +100,7 @@ For example, for the above error, here's an example of how to fix it:
 
 ### Provide name of the `DateTime` component where the error is happening.
 
-There are **three* components:
+There are **three** components:
 
 1.  The **Date**
 1.  The **Time** (includes the **fraction**)
