@@ -74,18 +74,26 @@ Given the above parsing assumptions, the categories of parsing errors are:
 
 In accordance with the "Elm Way", error messages should bend-over-backwards to be helpful.  Hence:
 
-*  Identify the digit sequence or delimiter by name.
+###  Identify the digit sequence or delimiter by name.
 
 > "The 'day-of-month', 29, is too large for its associated 'year' (2007) and 'month' (February)."
 
-*  Why the parser can't accept the digit-sequence or delimiter.
+###  Why the parser can't accept the digit-sequence or delimiter.
 
 > "The digits for the timezone offset for 'hours' is missing.
 
-*  A template that precisely yet succinctly defines where the error is occurring.  Hence, given the error message: `the fraction delimiter, '.', is present but is not followed by its associated digit-sequence for the fraction value itself.`
+###  A template
+
+A template is used to precisely yet succinctly define where the error is occurring.  Hence, given the error message: `the fraction delimiter, '.', is present but is not followed by its associated digit-sequence for the fraction value itself.`
 
 ```
           1992-05-29T12:25:12.-01:00
                              ^^
 ```
-   The above template uses pointer characters to identify precisely the part of the ISO8601 string where the problem is located. 
+The above template uses pointer characters to identify precisely the part of the ISO8601 string where the problem is located. 
+
+### Suggestions on how to solve the problem.
+
+For example, for the above error, here's an example of how to fix it:
+
+> "The fraction consists of 1 to 6 digits, but is rounded to the 3 most-significant digits."
