@@ -1,15 +1,19 @@
 ## The fully-formatted error message
 
+This error message complains that the input doesn't specify the timezone offset.  In reality, this is not necessarily illegal, such templates simply mean a (kind of careless) local time.  But, presume that in this example, the timezone offset information is necessary.
+
 ```
-An unexpected delimiter, '?', was encountered after the 'day-of-month' digits ('29'):
+The Timezone offset expression is missing from the end of the input:
 
-          1992-05-29?12:25:12.1-01:00 
-                  ^^X
+          1992-05-29?12:25:12.1
+                              ^X
 
-A 'T' belongs in that position.
+Consider supplying 'Z', a minus timezone offset (example '-04:00'), or positive timezone offset (example '+07:00').
 ```
 
 ## Substitutions
+
+*TODO* (content below needs to be updated)
 
 | **Name** | **Value** | **Type** | **Source** |
 |---|---|---|---|
