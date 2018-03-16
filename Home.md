@@ -6,6 +6,11 @@ This contains information on the **elm-community/elm-time** module that is "too 
 
 * **[[How We Want the ISO8601 Error Messages to Look]]**
 * **[[The Structured Error Messages]]** (derived from the previous topic)
+    * [[Required delimiter is missing]]
+    * [[Delimiter character isn't the correct one for the delimiter's position in the string]]
+    * [[Digit-sequence has wrong length]]
+    * [[Digit-sequence is out of range]]
+    * [[Date day-of-month is too large for the associated year and month]]
 
 ## Other
 
