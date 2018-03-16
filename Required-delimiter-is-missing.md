@@ -29,4 +29,5 @@ A 'T' belongs in that position.
 1.  The **Value** column above describes the example values in the sample error message above.
 1.  The offset of the actual error position is calculated: it is always after the sum of the **PreviousStartOffset** and the **PreviousCharCount**.
 1.  I cannot think of a time when the number of 'X' is anything other than one.  But we'll see.
-1.  Note that **TopLine** and **BottomLine have '?' marking where values will be substituted.
+1.  Note that **TopLine** and **BottomLine** have '?' marking where values will be substituted.
+1.  I'm wondering if the type of the preceding field can be automatically derived.
