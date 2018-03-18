@@ -11,6 +11,7 @@ This contains information on the **elm-community/elm-time** module that is "too 
     * [[Digit-sequence has wrong length]]
     * [[Digit-sequence is out of range]]
     * [[Date day-of-month is too large for the associated year and month]]
+* **[[Implementation Thoughts]]**
 
 ## Other
 
