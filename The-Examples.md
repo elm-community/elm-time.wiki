@@ -30,8 +30,7 @@ and how to set up your system to build and run them.
     cd elm-time
     elm-make --warn
     cd examples/with-timezone   # or examples/without-timezone
-    make                        # May take a minute
-    elm-live --output=index.js Main.elm --open
+    elm-live --output=index.js Main.elm --open --warn
     ```
 1. Browse http://localhost:8000 and observe the following browser screen for **with-timezone** example:  
 ![with_timezone](assets/with_timezone.png)  
