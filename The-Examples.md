@@ -20,7 +20,6 @@ and how to set up your system to build and run them.
 | node | v8.9.3 | **[node dist](https://nodejs.org/dist/v8.9.3/)** |
 | npm | 5.5.1 | Included as part of **node** install above |
 | elm-live | \>=&nbsp;v2.7.5 | `npm install -g elm-live` |
-| uglify-js | \>=&nbsp;3.3.4 | `npm install -g uglify-js` |
 
 ### Install and Run
 
@@ -29,12 +28,13 @@ and how to set up your system to build and run them.
     ```bash
     git clone git@github.com:elm-community/elm-time.git
     cd elm-time
-    elm-make
+    elm-make --warn
     cd examples/with-timezone   # or examples/without-timezone
-    make                        # May take a minute or two if uglifying for the first time
-    elm-live --output=index.min.js Main.elm --open
+    make                        # May take a minute
+    elm-live --output=index.js Main.elm --open
     ```
-1. Observe the following browser screen for **with-timezone** example:
+1. Browse http://localhost:8000 and observe the following browser screen for **with-timezone** example:
     ![with_timezone](assets/with_timezone.png)
-1. Observe the following browser screen for **without-timezone** example:
+Change to a different timezone in the dropdown and observe how the **ISO8601** rendering changes.
+1. Browse http://localhost:8000 and observe the following browser screen for **without-timezone** example:
     ![with_timezone](assets/without_timezone.png)
