@@ -33,8 +33,8 @@ and how to set up your system to build and run them.
     make                        # May take a minute
     elm-live --output=index.js Main.elm --open
     ```
-1. Browse http://localhost:8000 and observe the following browser screen for **with-timezone** example:
+1. Browse http://localhost:8000 and observe the following browser screen for **with-timezone** example:  
 ![with_timezone](assets/with_timezone.png)
 Change to a different timezone in the dropdown and observe how the **ISO8601** rendering changes.
-1. Browse http://localhost:8000 and observe the following browser screen for **without-timezone** example:
+1. Browse http://localhost:8000 and observe the following browser screen for **without-timezone** example:  
 ![with_timezone](assets/without_timezone.png)
